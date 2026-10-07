@@ -6,7 +6,7 @@ A streaming implementation of frequency estimation and heavy hitters algorithms 
 
 ### Overview
 
-Identifying heavy hitters (items with relative frequency >= phi) over fast, massive data streams is a fundamental problem where storing exact counts for all distinct elements becomes infeasible.
+Identifying heavy hitters (items with relative frequency >= `PHI`) over fast, massive data streams is a fundamental problem where storing exact counts for all distinct elements becomes infeasible.
 
 This project connects to a live TCP socket stream and compares two approximation techniques against the exact ground truth:
 * Points/items arrive continuously over a network socket stream.
